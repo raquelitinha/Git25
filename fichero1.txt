@@ -8,4 +8,5 @@ laaaaaaaaaaaaaaaaaaaaaaaaa
 para el stash
 para ver el tag
 para después del tag
+Esta linea la escribí en remoto
 
