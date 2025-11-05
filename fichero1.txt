@@ -5,4 +5,6 @@ Raquelita Santaolalla Bejarano
 para ver que no lo tiene en cuenta en el commit
 lalalala
 laaaaaaaaaaaaaaaaaaaaaaaaa
+para el stash
+para ver el tag
 
